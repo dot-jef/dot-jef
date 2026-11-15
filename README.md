@@ -7,7 +7,8 @@ experiences. My main focus is full-stack web development with JavaScript, PHP,
 Laravel, and MySQL.
 
 I am currently learning, building projects, and growing into a professional
-web developer one project at a time.
+web developer one project at a time. More specifically, learning Game Development for
+a hobby and building a Store Management System for a project.
 
 ## What I work with
 
