@@ -8,12 +8,13 @@ Laravel, and MySQL.
 
 I am currently learning, building projects, and growing into a professional
 web developer one project at a time. More specifically, learning Game Development for
-a hobby and building a Store Management System for a project.
+a hobby and building a Store Management System for a project. Also takes up Full-Stack Development
+with Java, Springboot and React.
 
 ## What I work with
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** PHP, Laravel, Node.js
+- **Frontend:** HTML, CSS, JavaScript, React (in Training)
+- **Backend:** PHP, Laravel, Node.js, Java and Springboot (in training)
 - **Database:** MySQL
 - **APIs and data:** REST APIs, JSON, LocalStorage
 - **Tools:** Git, GitHub, Visual Studio Code, Vite
