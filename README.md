@@ -1,6 +1,6 @@
 # Hi, I'm Jeferson Esteron 👋
 
-### Aspiring Web Engineer · BSIT Graduate · Philippines
+### Aspiring Web/Software Engineer · BSIT Graduate · Philippines
 
 I build practical web applications and enjoy turning ideas into useful digital
 experiences. My main focus is full-stack web development with JavaScript, PHP,
